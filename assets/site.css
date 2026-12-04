@@ -543,6 +543,8 @@ a.glass-card:hover { transform: translateY(-4px); border-color: rgba(255, 255, 2
 .foot-brand small { display: block; margin-top: 7px; font-size: 9.5px; letter-spacing: .26em; color: var(--dim); }
 .foot a { text-decoration: none; }
 .foot a:hover { color: var(--ink); }
+.foot-links { display: flex; gap: 22px; }
+.studio-copy > p.studio-where { font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: var(--gold); margin-top: 18px; }
 
 /* ---------- scroll reveal ---------- */
 .reveal { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s cubic-bezier(.2, .7, .2, 1); }

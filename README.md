@@ -8,6 +8,7 @@ Plain static files, no build step:
 - `index.html`, `assets/site.css`, `assets/site.js`: the page
 - `assets/play.js`: the playful layer (launchers that fire cannonballs at
   the world cards, living posters, counting stats)
+- `terms.html`: Terms of Service (served at `/terms`), from AmazedSaints LLC
 - `privacy.html`: privacy policy (served at `/privacy`; use
   `https://www.amazedsaints.com/privacy` in the Play Console)
 - `404.html`, `robots.txt`, `sitemap.xml`, `_headers` (Cloudflare Pages headers)
